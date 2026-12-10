@@ -42,3 +42,7 @@ It is not a guarantee against reverse engineering. Windows trust observations
 and compatibility are specific to tested releases and environments.
 
 Copyright JE Horizon. Application use is governed by the purchased license.
+
+---
+
+**More from JE Horizon:** [jehorizon.com](https://jehorizon.com) · [Hugging Face (`tjarvis91`)](https://huggingface.co/tjarvis91)
