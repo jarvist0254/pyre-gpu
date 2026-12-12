@@ -3,6 +3,8 @@
 PyRe plans and supervises Python workloads on CPU and NVIDIA CUDA in the current
 packaged desktop. It does not convert arbitrary CPU code into GPU code.
 
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+
 [Product and release status](https://pyre.jehorizon.com/)
 
 This repository contains public product documentation and issue reporting.
@@ -62,3 +64,7 @@ Credit applies to this public product documentation. See the repository license 
   url = {https://github.com/jarvist0254/pyre-gpu}
 }
 ```
+
+Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
+
+[je-horizon-discord]: https://discord.gg/PtuHZDv5ju
