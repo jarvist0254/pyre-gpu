@@ -8,6 +8,4 @@ Do not include live credentials, payment information or another person's data.
 Avoid posting unpatched access-control details in public issues. If a test uses
 an account or artifact, use one you own and identify any resulting side effects.
 
-This repository contains documentation only. Purchase and application downloads
-remain closed during final verification. Availability will be announced through
-the [product website](https://pyre.jehorizon.com/).
+This repository contains documentation only. Use the [official PyRe GPU page](https://jehorizon.com/pyre/) for the Microsoft Store download.

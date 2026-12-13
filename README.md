@@ -3,25 +3,20 @@
 PyRe plans and supervises Python workloads on CPU and NVIDIA CUDA in the current
 packaged desktop. It does not convert arbitrary CPU code into GPU code.
 
-**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for product questions and discussion.
 
-[Product and release status](https://pyre.jehorizon.com/)
+[Download PyRe GPU from Microsoft Store](https://apps.microsoft.com/detail/9MZPG0LSZS31) · [Product details](https://jehorizon.com/pyre/) · [User guide](https://jehorizon.com/help/pyre/)
 
-This repository contains public product documentation and issue reporting.
-Application source and downloads are distributed separately by JE Horizon.
+The Windows download is free. Check the Store listing and installed app for current requirements, trial limits and paid features. This repository contains public documentation and issue reporting only.
 
-## Developer preview
+## Developer preview test history
 
-The Windows developer preview is undergoing final release verification.
-Purchase and application downloads are not open yet. Protected Windows x64
+These observations apply to the September 2026 preview. Protected Windows x64
 CPython 3.10–3.13 installs, the PySide6 desktop, CPU concurrency, cancellation and
 crash recovery passed on the test host. NVIDIA CUDA execution and output parity
 passed on an RTX 5070 Ti. Intel XPU and AMD ROCm probes are reference paths for
 future compatibility work; the current packaged desktop cannot schedule those
 backends, and physical Intel and AMD hardware remains NOT_CHECKED.
-
-The introductory price is **$29 USD one time**, for perpetual use of the purchased
-application and compatible v1.x updates. There is no recurring subscription.
 
 ## What PyRe does
 

@@ -14,6 +14,4 @@ links, session cookies, provider tokens, payment details or proprietary applicat
 files. Security reports belong in the private channel described in
 [SECURITY.md](SECURITY.md).
 
-Product availability, purchases and application downloads are handled at
-[pyre.jehorizon.com](https://pyre.jehorizon.com/).
-
+[Microsoft Store download](https://apps.microsoft.com/detail/9MZPG0LSZS31) · [PyRe GPU help](https://jehorizon.com/help/pyre/)
