@@ -1,3 +1,32 @@
+<!-- jeh-hero -->
+<div align="center">
+
+# ⚡ PyRe GPU by JE Horizon
+
+**Durable Windows Python Workload Planner & Supervisor — CPU Concurrency · RAM/VRAM Budgets · Exclusive NVIDIA CUDA Reservation**
+
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-9MZPG0LSZS31-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9MZPG0LSZS31)
+[![Product Page](https://img.shields.io/badge/JE_Horizon-jehorizon.com%2Fpyre-0ea5e9?style=for-the-badge)](https://jehorizon.com/pyre/)
+[![User Guide](https://img.shields.io/badge/Guide-jehorizon.com%2Fhelp%2Fpyre-10b981?style=for-the-badge)](https://jehorizon.com/help/pyre/)
+![CUDA](https://img.shields.io/badge/Backend-CPython_3.10--3.13_%7C_NVIDIA_CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PtuHZDv5ju)
+
+[**Download on Microsoft Store**](https://apps.microsoft.com/detail/9MZPG0LSZS31) · [**Installation**](docs/installation.md) · [**Compatibility**](docs/compatibility.md) · [**Measured Benchmarks**](docs/benchmarks.md) · [**Support**](SUPPORT.md)
+
+</div>
+
+```mermaid
+flowchart LR
+    SCRIPT["Python Workload (CPython 3.10–3.13)"] --> GUARD["Resource Admission (RAM / Commit / VRAM / Disk / Thermal)"]
+    GUARD -->|"CPU Lane"| CPU["Concurrent Admitted CPU Execution"]
+    GUARD -->|"CUDA Lane"| GPU["Exclusive Per-GPU NVIDIA CUDA Reservation"]
+    CPU --> REC["Durable Local Controller & Crash-Resilient Receipts"]
+    GPU --> REC
+```
+
+---
+<!-- /jeh-hero -->
+
 # PyRe GPU by JE Horizon
 
 PyRe plans and supervises Python workloads on CPU and NVIDIA CUDA in the current
@@ -63,3 +92,20 @@ Credit applies to this public product documentation. See the repository license 
 Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
 
 [je-horizon-discord]: https://discord.gg/PtuHZDv5ju
+
+
+<!-- jeh-ecosystem-nav -->
+---
+
+<div align="center">
+
+### 🧭 Explore the JE Horizon Ecosystem
+
+| 🖥️ Multi-GPU & OS | 🪟 Microsoft Store Apps | 🔬 Local-AI Research & Models |
+|---|---|---|
+| [**Pool Forge** (Multi-GPU VRAM Pooling)](https://github.com/jarvist0254/poolforge) | [**Qovaryx** (`9PM4GV91FGFC`)](https://apps.microsoft.com/detail/9PM4GV91FGFC) · [**PyRe GPU**](https://github.com/jarvist0254/pyre-gpu) | [**JE Horizon Research Hub**](https://github.com/jarvist0254/research) |
+| [**Herizon Linux** (Debian 13 + Offline AI)](https://github.com/jarvist0254/herizon-linux) | [**OmniHorizon CRM**](https://github.com/jarvist0254/omnihorizon-crm) · [**ContractorDesk**](https://github.com/jarvist0254/contractordesk) | [**Hugging Face (`tjarvis91`)**](https://huggingface.co/tjarvis91) |
+| [**The Harness & J-Link** (4-Bay GPU Fabric)](https://github.com/jarvist0254/the-harness) | [**FilePerch**](https://github.com/jarvist0254/fileperch) · [**CutoverCheck**](https://github.com/jarvist0254/cutovercheck) · [**RevLatch**](https://github.com/jarvist0254/revlatch) · [**ScopeStamp**](https://github.com/jarvist0254/scopestamp) · [**Wittlet**](https://github.com/jarvist0254/wittlet) | [**Qovaryx Archive (`Qovaryx`)**](https://huggingface.co/Qovaryx) · [**Portfolio**](https://jarvist0254.github.io) |
+
+</div>
+<!-- /jeh-ecosystem-nav -->
